@@ -1,0 +1,30 @@
+# Local data and extracts
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+*.dump
+*.backup
+*.csv
+*.parquet
+*.xlsx
+*.log
+
+# Credentials and environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local Power BI state and embedded data
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+*.pbix
+*.pbiLocal
+Thumbs.db
+.DS_Store
